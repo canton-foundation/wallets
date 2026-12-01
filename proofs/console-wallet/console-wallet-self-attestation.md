@@ -74,6 +74,12 @@ Console Wallet supports automatic UTXO merging. Enabling "Merge UTXOs" creates a
 
 "Manual merge UTXOs" is also available for immediate consolidation.
 
+## Transfer object / proof of transfer support `transfer_proof`
+
+Console Wallet provides a structured record for every completed transfer. Transfer details show the sender, receiver, amount, status, finalized time and memo, link to the full transaction on CCView, and show the transaction JSON with a copy button.
+
+[Transfer details](./console-wallet-self-attestation-images/transfer_proof-details.png) · [Transaction JSON](./console-wallet-self-attestation-images/transfer_proof-json.png) · [Transaction](https://ccview.io/updates/122099b7c9c05a6a27a4e899042f21c2542be7bcda49154f2029f73209e0eb30630b/)
+
 ## Clear signing `clear_signing`
 
 Console Wallet shows readable details before confirmation: recipient, sender account, network, expiration date, traffic, amount, network fee, total and memo.
