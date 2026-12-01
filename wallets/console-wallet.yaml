@@ -71,6 +71,10 @@ features:
     proof: proofs/console-wallet/console-wallet-self-attestation.md#utxo-merge-delegation-contract-enabled-utxo_merge_delegation
     verified_by: []
 
+  # --- Validator Hosting ---
+  validator_hosting_shared:
+    supported: true
+
   # --- Transaction Signing ---
   policy_workflows:
     supported: true
@@ -79,6 +83,11 @@ features:
     reason: 'Not supported yet'
 
   # --- Wallet Capabilities ---
+  compliance: "Phishing site protection; advisory address-risk screening and recipient scanning by Intercepta. No compliance certifications."
+  transfer_proof:
+    supported: true
+    proof: proofs/console-wallet/console-wallet-self-attestation.md#transfer-object-proof-of-transfer-support-transfer_proof
+    verified_by: []
   clear_signing:
     supported: true
     proof: proofs/console-wallet/console-wallet-self-attestation.md#clear-signing-clear_signing
@@ -88,12 +97,5 @@ features:
     proof: proofs/console-wallet/console-wallet-self-attestation.md#integrated-swaps-integrated_swaps
     verified_by: []
 
-  assets_supported:
-    [
-      'CC',
-      'USDCx',
-      'CBTC',
-      'Other CIP-0056 tokens (auto-detected)',
-      'ETH / ERC-20 on any EVM networks (Ethereum and Base added by default)',
-    ]
+  assets_supported: ['CC', 'USDCx', 'CBTC', 'Other CIP-0056 tokens (auto-detected)', 'ETH / ERC-20 on any EVM networks (Ethereum and Base added by default)']
   languages_supported: [English, Deutsch, Indonesia, Türkçe, español, français, italiano, हिन्दी]
